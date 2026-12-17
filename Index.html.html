@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta name="viewport" content="width=device-width">
+<title>Dicionário de Acordes - versão escura com som</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1f1e1d;background:#fff;overflow-wrap:break-word}
+p,h1,h2,h3,h4,h5,h6,li,td,th,figcaption{unicode-bidi:plaintext}
+h1,h2,h3,h4,h5,h6{line-height:1.3}
+img{max-width:100%;height:auto}
+.crop{display:inline-block;position:relative;overflow:hidden;max-width:100%}
+.crop img{position:absolute;max-width:none}
+figure{margin:1.5rem 0}
+figcaption{color:#5e5d59;font-size:.875rem}
+[data-align=center]{display:block;margin-inline:auto;text-align:center}
+[data-align=right]{display:block;margin-left:auto;text-align:right}
+table{border-collapse:collapse;margin:1rem 0}
+th,td{border:1px solid #d1cfc5;padding:.4rem .6rem;vertical-align:top}
+th{background:#f5f4ed;text-align:start}
+table[data-door-borders] :is(th,td){border-width:0}
+table[data-door-borders=horizontal] :is(th,td){border-block-width:1px}
+pre,code{font-family:ui-monospace,monospace;font-size:.875em;background:#f5f4ed}
+pre{padding:1rem;white-space:pre-wrap}
+pre code{font-size:inherit}
+blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid #d1cfc5}
+blockquote[data-callout]{position:relative;padding:10px 16px 10px 44px;border:0;border-radius:12px;background:14px 13px/20px no-repeat;color:#1f1e1d;color-scheme:light;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+blockquote[data-callout=info]{background-color:#e5effb;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%231757ac' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.376'/%3E%3Ccircle cx='10' cy='6.5' r='.375' fill='%231757ac'/%3E%3Cpath d='M10 9.63V13.38'/%3E%3C/svg%3E")}
+blockquote[data-callout=success]{background-color:#def2e0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23006c10' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.375'/%3E%3Cpath d='M6.75 10.375L9.25 13.125L13.25 7.375'/%3E%3C/svg%3E")}
+blockquote[data-callout=warning]{background-color:#fef6e3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23794c02' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.958 11.5L12.727 6.24C11.824 4.77 11.373 4.04 10.794 3.79C10.287 3.57 9.713 3.57 9.206 3.79C8.627 4.04 8.176 4.77 7.273 6.24L4.042 11.5C3.063 13.09 2.574 13.89 2.63 14.55C2.679 15.12 2.972 15.64 3.434 15.98C3.964 16.38 4.899 16.38 6.769 16.38L13.231 16.38C15.101 16.38 16.036 16.38 16.566 15.98C17.028 15.64 17.321 15.12 17.37 14.55C17.426 13.89 16.937 13.09 15.958 11.5ZM10 7.62V10.38'/%3E%3Ccircle cx='10' cy='13' r='.375' fill='%23794c02'/%3E%3C/svg%3E")}
+.callout-lead{position:absolute;left:14px;opacity:0}
+blockquote[data-callout]>:first-child{margin-top:0}
+blockquote[data-callout]>:last-child{margin-bottom:0}
+li>p{margin:.25rem 0}
+li[data-checked]{list-style:none}
+li[data-checked]>:is(p,h1,h2,h3,h4,h5,h6):first-child{display:inline}
+mark{background:#fde5b4}
+mark[data-color=green]{background:#c7eac5}
+mark[data-color=blue]{background:#cfe2f9}
+mark[data-color=pink]{background:#f7d3e0}
+mark[data-color=purple]{background:#e0dcf8}
+mark[data-color=grey]{background:#e1e1de}
+mark[data-color=red]{background:#f9bebe}
+mark[data-color=orange]{background:#f7d9ca}
+mark[data-color=teal]{background:#bfeee5}
+[data-bg-deep]{color-scheme:dark;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[data-bg-deep] a[href]{color:light-dark(#00e,#9dc8f7)}
+[data-bg-deep] code{background:#fff3;background:light-dark(#f5f4ed,#fff3)}
+a mark[data-bg-deep]{text-decoration:underline}
+[data-bg-deep] figcaption{color:inherit}
+[data-bg-deep] :is(pre,:is(mark,th,[data-bg]):not([data-bg-deep])){color-scheme:light;color:#1f1e1d}
+[data-text-color=red]{color:#a42528;color:light-dark(#a42528,#f17778)}
+[data-text-color=yellow]{color:#895902;color:light-dark(#895902,#e49c06)}
+[data-text-color=green]{color:#006c10;color:light-dark(#006c10,#53c556)}
+[data-text-color=teal]{color:#006674;color:light-dark(#006674,#00c2c9)}
+[data-text-color=purple]{color:#5437b8;color:light-dark(#5437b8,#a89af0)}
+[data-text-color=grey]{color:#5e5e5e;color:light-dark(#5e5e5e,#a4a4a4)}
+[data-text-color=orange]{color:#90370f;color:light-dark(#90370f,#f18a59)}
+[data-text-color=pink]{color:#902552;color:light-dark(#902552,#ee7fac)}
+@supports not (color:light-dark(#000,#fff)){[data-bg-deep] [data-text-color]{color:inherit}}
+[data-door-font=sans]{font-family:system-ui}
+[data-door-font=serif]{font-family:Georgia}
+[data-door-font=mono]{font-family:ui-monospace}
+[data-door-font=arial]{font-family:Arial}
+[data-door-font=courier]{font-family:Courier New}
+[data-door-font=georgia]{font-family:Georgia}
+[data-door-font=helvetica]{font-family:Helvetica}
+[data-door-font=times]{font-family:Times New Roman}
+[data-door-font=verdana]{font-family:Verdana}
+</style>
+</head>
+<body>
+<h1 id="dicionário-de-acordes-de-violão">Dicionário de Acordes de Violão</h1>
+<p>Como usar: copie todo o código da seção abaixo, cole num arquivo de texto e salve com o nome acordes.html. Abra o arquivo no navegador do celular. Digite o nome do acorde na barra, por exemplo C, Am, G7, F#m, Bb ou Dm7, e toque em Buscar acorde. Toque em Ouvir para escutar o som.</p>
+<h2 id="código-da-página">Código da página</h2>
+<pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;pt-BR&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;Dicionário de Acordes&lt;/title&gt;
+&lt;style&gt;
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 20px 16px 40px; background: #1c1c1c; color: #eee; font-family: Arial, Helvetica, sans-serif; display: flex; justify-content: center; }
+  .app { width: 100%; max-width: 420px; }
+  h1 { font-size: 1.5rem; margin: 10px 0 4px; }
+  .sub { color: #999; font-size: .95rem; margin-bottom: 14px; }
+  .topo { display: flex; justify-content: flex-end; align-items: center; gap: 8px; font-size: .9rem; margin-bottom: 8px; }
+  .card { border: 1px solid #333; border-radius: 22px; padding: 16px; background: #1f1f1f; }
+  #busca { width: 100%; padding: 14px; font-size: 1.1rem; background: #2b2b2b; color: #eee; border: 0; border-radius: 12px; outline: none; }
+  #msg { color: #e57373; min-height: 1.3em; margin: 8px 2px 0; font-size: .9rem; }
+  #nome { font-size: 2rem; font-weight: bold; text-align: center; margin: 6px 0 0; min-height: 2.4rem; }
+  #desenho { display: flex; justify-content: center; }
+  .botoes { display: flex; gap: 10px; margin-top: 10px; }
+  button { flex: 1; padding: 14px; font-size: 1rem; border-radius: 12px; border: 1px solid #333; background: #111; color: #eee; cursor: pointer; }
+  button.principal { background: #8a6d3b; border-color: #8a6d3b; color: #fff; font-weight: bold; }
+  .switch { position: relative; width: 44px; height: 24px; background: #444; border-radius: 12px; cursor: pointer; }
+  .switch::after { content: &#39;&#39;; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #ccc; transition: .2s; }
+  .switch.on { background: #8a6d3b; }
+  .switch.on::after { left: 23px; background: #fff; }
+  .dica { color: #777; font-size: .8rem; margin-top: 14px; line-height: 1.4; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;app&quot;&gt;
+  &lt;h1&gt;Dicionário de Acordes&lt;/h1&gt;
+  &lt;div class=&quot;sub&quot;&gt;Busque um acorde pelo nome&lt;/div&gt;
+  &lt;div class=&quot;topo&quot;&gt;&lt;span&gt;Canhoto&lt;/span&gt;&lt;div id=&quot;canhoto&quot; class=&quot;switch&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;input id=&quot;busca&quot; type=&quot;text&quot; placeholder=&quot;Digite o acorde&quot; autocomplete=&quot;off&quot; autocapitalize=&quot;none&quot; autocorrect=&quot;off&quot;&gt;
+    &lt;div id=&quot;msg&quot;&gt;&lt;/div&gt;
+    &lt;div id=&quot;nome&quot;&gt;&lt;/div&gt;
+    &lt;div id=&quot;desenho&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;botoes&quot;&gt;
+      &lt;button id=&quot;limpar&quot;&gt;Limpar&lt;/button&gt;
+      &lt;button id=&quot;buscar&quot; class=&quot;principal&quot;&gt;Buscar acorde&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;botoes&quot;&gt;
+      &lt;button id=&quot;ouvir&quot; class=&quot;principal&quot;&gt;▶ Ouvir acorde&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;dica&quot;&gt;Exemplos: C, Am, G7, F#m, Bb, Dm7, Cmaj7, Asus4, Edim. Use # para sustenido e b para bemol. Os números dentro das bolinhas mostram o dedo: 1 indicador, 2 médio, 3 anelar, 4 mindinho.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const NOTAS = [&quot;C&quot;,&quot;C#&quot;,&quot;D&quot;,&quot;D#&quot;,&quot;E&quot;,&quot;F&quot;,&quot;F#&quot;,&quot;G&quot;,&quot;G#&quot;,&quot;A&quot;,&quot;A#&quot;,&quot;B&quot;];
+const BEMOIS = {&quot;Db&quot;:&quot;C#&quot;,&quot;Eb&quot;:&quot;D#&quot;,&quot;Gb&quot;:&quot;F#&quot;,&quot;Ab&quot;:&quot;G#&quot;,&quot;Bb&quot;:&quot;A#&quot;,&quot;Cb&quot;:&quot;B&quot;,&quot;Fb&quot;:&quot;E&quot;,&quot;E#&quot;:&quot;F&quot;,&quot;B#&quot;:&quot;C&quot;};
+
+// Cordas da mais grave (Mi) para a mais aguda (mi). Notas MIDI das cordas soltas.
+const AFINACAO = [40, 45, 50, 55, 59, 64];
+const NOMES_CORDAS = [&quot;E&quot;,&quot;A&quot;,&quot;D&quot;,&quot;G&quot;,&quot;B&quot;,&quot;E&quot;];
+
+// Formas em posição aberta: [corda6..corda1], -1 = abafada, 0 = solta, n = casa
+const ABERTOS = {
+  &quot;C&quot;:[-1,3,2,0,1,0], &quot;C7&quot;:[-1,3,2,3,1,0], &quot;Cmaj7&quot;:[-1,3,2,0,0,0],
+  &quot;D&quot;:[-1,-1,0,2,3,2], &quot;Dm&quot;:[-1,-1,0,2,3,1], &quot;D7&quot;:[-1,-1,0,2,1,2], &quot;Dm7&quot;:[-1,-1,0,2,1,1], &quot;Dmaj7&quot;:[-1,-1,0,2,2,2], &quot;Dsus4&quot;:[-1,-1,0,2,3,3], &quot;Dsus2&quot;:[-1,-1,0,2,3,0],
+  &quot;E&quot;:[0,2,2,1,0,0], &quot;Em&quot;:[0,2,2,0,0,0], &quot;E7&quot;:[0,2,0,1,0,0], &quot;Em7&quot;:[0,2,0,0,0,0], &quot;Emaj7&quot;:[0,2,1,1,0,0], &quot;Esus4&quot;:[0,2,2,2,0,0],
+  &quot;G&quot;:[3,2,0,0,0,3], &quot;G7&quot;:[3,2,0,0,0,1], &quot;Gmaj7&quot;:[3,2,0,0,0,2],
+  &quot;A&quot;:[-1,0,2,2,2,0], &quot;Am&quot;:[-1,0,2,2,1,0], &quot;A7&quot;:[-1,0,2,0,2,0], &quot;Am7&quot;:[-1,0,2,0,1,0], &quot;Amaj7&quot;:[-1,0,2,1,2,0], &quot;Asus4&quot;:[-1,0,2,2,3,0], &quot;Asus2&quot;:[-1,0,2,2,0,0],
+  &quot;B7&quot;:[-1,2,1,2,0,2]
+};
+
+// Formas de pestana (relativas à casa da pestana). Modelo de E: raiz na corda 6. Modelo de A: raiz na corda 5.
+const MODELO_E = {
+  &quot;&quot;:[0,2,2,1,0,0], &quot;m&quot;:[0,2,2,0,0,0], &quot;7&quot;:[0,2,0,1,0,0], &quot;m7&quot;:[0,2,0,0,0,0],
+  &quot;maj7&quot;:[0,2,1,1,0,0], &quot;sus4&quot;:[0,2,2,2,0,0], &quot;aug&quot;:[0,3,2,1,1,0]
+};
+const MODELO_A = {
+  &quot;&quot;:[-1,0,2,2,2,0], &quot;m&quot;:[-1,0,2,2,1,0], &quot;7&quot;:[-1,0,2,0,2,0], &quot;m7&quot;:[-1,0,2,0,1,0],
+  &quot;maj7&quot;:[-1,0,2,1,2,0], &quot;sus4&quot;:[-1,0,2,2,3,0], &quot;sus2&quot;:[-1,0,2,2,0,0],
+  &quot;dim&quot;:[-1,0,1,2,1,-1], &quot;aug&quot;:[-1,0,3,2,2,-1]
+};
+
+// Dedos sugeridos: calcula 1 a 4 a partir das casas e da pestana
+function calculaDedos(casas, pestana) {
+  const dedos = casas.map(() =&gt; 0);
+  const notas = [];
+  casas.forEach((c, i) =&gt; { if (c &gt; 0) notas.push({ i: i, c: c }); });
+  if (!notas.length) return dedos;
+  const menor = Math.min.apply(null, notas.map(n =&gt; n.c));
+  // Pestana: todas as notas na casa mais baixa recebem dedo 1 quando é pestana
+  let ordem = notas.slice().sort((a, b) =&gt; a.c - b.c || b.i - a.i);
+  let proximo = 1;
+  let casaAtual = null;
+  ordem.forEach(n =&gt; {
+    if (pestana &amp;&amp; n.c === pestana) { dedos[n.i] = 1; casaAtual = n.c; if (proximo &lt; 2) proximo = 2; return; }
+    if (!pestana &amp;&amp; n.c === menor) { dedos[n.i] = 1; return; }
+    if (!pestana &amp;&amp; proximo === 1) proximo = 2;
+    dedos[n.i] = Math.min(proximo, 4);
+    proximo++;
+  });
+  // Ajuste: sem pestana, notas na mesma casa mais baixa usam o dedo 1 apenas na primeira; as outras seguem a ordem
+  if (!pestana) {
+    let usado = 0;
+    const porCasa = {};
+    ordem.forEach(n =&gt; { (porCasa[n.c] = porCasa[n.c] || []).push(n); });
+    const casasOrd = Object.keys(porCasa).map(Number).sort((a, b) =&gt; a - b);
+    let d = 1;
+    casasOrd.forEach(cs =&gt; {
+      porCasa[cs].forEach(n =&gt; { dedos[n.i] = Math.min(d, 4); d++; });
+    });
+  }
+  return dedos;
+}
+
+function normaliza(raiz) {
+  raiz = raiz.charAt(0).toUpperCase() + raiz.slice(1);
+  if (BEMOIS[raiz]) raiz = BEMOIS[raiz];
+  return raiz;
+}
+
+function acha(texto) {
+  const m = texto.trim().match(/^([A-Ga-g][#b]?)(.*)$/);
+  if (!m) return null;
+  const bruta = m[1].charAt(0).toUpperCase() + m[1].slice(1);
+  const raiz = normaliza(m[1]);
+  let suf = m[2].trim();
+  const s = suf.toLowerCase();
+  if (s === &quot;maj&quot; || suf === &quot;M&quot;) suf = &quot;&quot;;
+  else if (s === &quot;min&quot; || s === &quot;-&quot;) suf = &quot;m&quot;;
+  else if (s === &quot;º&quot; || s === &quot;o&quot;) suf = &quot;dim&quot;;
+  else if (s === &quot;+&quot;) suf = &quot;aug&quot;;
+  else if (s === &quot;min7&quot;) suf = &quot;m7&quot;;
+  else if (suf === &quot;M7&quot; || s === &quot;maj7&quot;) suf = &quot;maj7&quot;;
+  else suf = s;
+  const idx = NOTAS.indexOf(raiz);
+  if (idx &lt; 0) return null;
+
+  const nome = bruta + suf;
+  const chave = raiz + suf;
+  if (ABERTOS[chave]) {
+    const casas = ABERTOS[chave].slice();
+    return { casas: casas, pestana: 0, nome: nome, dedos: calculaDedos(casas, 0) };
+  }
+
+  const casaE = (idx - NOTAS.indexOf(&quot;E&quot;) + 12) % 12;
+  const casaA = (idx - NOTAS.indexOf(&quot;A&quot;) + 12) % 12;
+  let forma = null, casaPest = 0;
+  if (MODELO_E[suf] &amp;&amp; casaE &gt; 0 &amp;&amp; casaE &lt;= 8) { forma = MODELO_E[suf].slice(); casaPest = casaE; }
+  else if (MODELO_A[suf] &amp;&amp; casaA &gt; 0) { forma = MODELO_A[suf].slice(); casaPest = casaA; }
+  else if (MODELO_E[suf] &amp;&amp; casaE &gt; 0) { forma = MODELO_E[suf].slice(); casaPest = casaE; }
+  if (!forma) return null;
+  const casas = forma.map(c =&gt; c &lt; 0 ? -1 : c + casaPest);
+  return { casas: casas, pestana: casaPest, nome: nome, dedos: calculaDedos(casas, casaPest) };
+}
+
+let canhoto = false;
+let atual = null;
+
+function desenha(r) {
+  const W = 300, H = 380, x0 = 70, y0 = 70, dx = 36, dy = 52, nCasas = 5;
+  const usadas = r.casas.filter(c =&gt; c &gt; 0);
+  let inicio = 1;
+  if (usadas.length &amp;&amp; Math.max.apply(null, usadas) &gt; 5) inicio = Math.min.apply(null, usadas);
+  const ordem = canhoto ? [5,4,3,2,1,0] : [0,1,2,3,4,5];
+  const posX = i =&gt; x0 + ordem.indexOf(i) * dx;
+  let s = &#39;&lt;svg width=&quot;&#39; + W + &#39;&quot; height=&quot;&#39; + H + &#39;&quot; viewBox=&quot;0 0 &#39; + W + &#39; &#39; + H + &#39;&quot;&gt;&#39;;
+  // Nomes das cordas no topo
+  ordem.forEach(i =&gt; { s += &#39;&lt;text x=&quot;&#39; + posX(i) + &#39;&quot; y=&quot;&#39; + (y0 - 38) + &#39;&quot; font-size=&quot;18&quot; text-anchor=&quot;middle&quot; fill=&quot;#999&quot;&gt;&#39; + NOMES_CORDAS[i] + &#39;&lt;/text&gt;&#39;; });
+  // Pestana superior (nut)
+  if (inicio === 1) s += &#39;&lt;rect x=&quot;&#39; + (x0 - 6) + &#39;&quot; y=&quot;&#39; + (y0 - 8) + &#39;&quot; width=&quot;&#39; + (dx*5 + 12) + &#39;&quot; height=&quot;10&quot; rx=&quot;4&quot; fill=&quot;#777&quot;/&gt;&#39;;
+  // Cordas
+  for (let i = 0; i &lt; 6; i++) s += &#39;&lt;line x1=&quot;&#39; + (x0 + i*dx) + &#39;&quot; y1=&quot;&#39; + y0 + &#39;&quot; x2=&quot;&#39; + (x0 + i*dx) + &#39;&quot; y2=&quot;&#39; + (y0 + nCasas*dy) + &#39;&quot; stroke=&quot;#666&quot; stroke-width=&quot;2.5&quot;/&gt;&#39;;
+  // Trastes
+  for (let j = 0; j &lt;= nCasas; j++) s += &#39;&lt;line x1=&quot;&#39; + x0 + &#39;&quot; y1=&quot;&#39; + (y0 + j*dy) + &#39;&quot; x2=&quot;&#39; + (x0 + 5*dx) + &#39;&quot; y2=&quot;&#39; + (y0 + j*dy) + &#39;&quot; stroke=&quot;#555&quot; stroke-width=&quot;2&quot;/&gt;&#39;;
+  // Números das casas na lateral
+  for (let j = 0; j &lt; nCasas; j++) s += &#39;&lt;text x=&quot;&#39; + (x0 - 38) + &#39;&quot; y=&quot;&#39; + (y0 + j*dy + dy/2 + 6) + &#39;&quot; font-size=&quot;18&quot; text-anchor=&quot;middle&quot; fill=&quot;#777&quot;&gt;&#39; + (inicio + j) + &#39;&lt;/text&gt;&#39;;
+  // Barra da pestana
+  if (r.pestana) {
+    const idxs = r.casas.map((c, i) =&gt; c === r.pestana ? i : -1).filter(i =&gt; i &gt;= 0);
+    const xs = idxs.map(posX);
+    const a = Math.min.apply(null, xs), b = Math.max.apply(null, xs);
+    const y = y0 + (r.pestana - inicio + 0.5) * dy;
+    s += &#39;&lt;rect x=&quot;&#39; + (a - 13) + &#39;&quot; y=&quot;&#39; + (y - 13) + &#39;&quot; width=&quot;&#39; + (b - a + 26) + &#39;&quot; height=&quot;26&quot; rx=&quot;13&quot; fill=&quot;#8a6d3b&quot;/&gt;&#39;;
+    s += &#39;&lt;text x=&quot;&#39; + (a) + &#39;&quot; y=&quot;&#39; + (y + 6) + &#39;&quot; font-size=&quot;16&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot; fill=&quot;#fff&quot;&gt;1&lt;/text&gt;&#39;;
+  }
+  // Dedos, soltas e abafadas
+  r.casas.forEach((c, i) =&gt; {
+    const x = posX(i);
+    if (c === -1) s += &#39;&lt;text x=&quot;&#39; + x + &#39;&quot; y=&quot;&#39; + (y0 + nCasas*dy + 32) + &#39;&quot; font-size=&quot;24&quot; text-anchor=&quot;middle&quot; fill=&quot;#eee&quot;&gt;✕&lt;/text&gt;&#39;;
+    else if (c === 0) s += &#39;&lt;circle cx=&quot;&#39; + x + &#39;&quot; cy=&quot;&#39; + (y0 + nCasas*dy + 24) + &#39;&quot; r=&quot;8&quot; fill=&quot;none&quot; stroke=&quot;#eee&quot; stroke-width=&quot;2.5&quot;/&gt;&#39;;
+    else if (!(r.pestana &amp;&amp; c === r.pestana &amp;&amp; i !== idxPrimeiraPest(r))) {
+      if (r.pestana &amp;&amp; c === r.pestana) return;
+      const y = y0 + (c - inicio + 0.5) * dy;
+      s += &#39;&lt;circle cx=&quot;&#39; + x + &#39;&quot; cy=&quot;&#39; + y + &#39;&quot; r=&quot;14&quot; fill=&quot;#8a6d3b&quot;/&gt;&#39;;
+      s += &#39;&lt;text x=&quot;&#39; + x + &#39;&quot; y=&quot;&#39; + (y + 6) + &#39;&quot; font-size=&quot;16&quot; font-weight=&quot;bold&quot; text-anchor=&quot;middle&quot; fill=&quot;#fff&quot;&gt;&#39; + r.dedos[i] + &#39;&lt;/text&gt;&#39;;
+    }
+  });
+  s += &#39;&lt;/svg&gt;&#39;;
+  return s;
+}
+function idxPrimeiraPest(r) { return r.casas.findIndex(c =&gt; c === r.pestana); }
+
+// Som: sintetizador simples de violão com Web Audio
+let ctxAudio = null;
+function toca(r) {
+  if (!ctxAudio) ctxAudio = new (window.AudioContext || window.webkitAudioContext)();
+  if (ctxAudio.state === &quot;suspended&quot;) ctxAudio.resume();
+  let t = ctxAudio.currentTime + 0.05;
+  r.casas.forEach((c, i) =&gt; {
+    if (c &lt; 0) return;
+    const midi = AFINACAO[i] + c;
+    const freq = 440 * Math.pow(2, (midi - 69) / 12);
+    nota(freq, t);
+    t += 0.07;
+  });
+}
+function nota(freq, inicio) {
+  const osc = ctxAudio.createOscillator();
+  const osc2 = ctxAudio.createOscillator();
+  const ganho = ctxAudio.createGain();
+  const filtro = ctxAudio.createBiquadFilter();
+  osc.type = &quot;triangle&quot;; osc2.type = &quot;sawtooth&quot;;
+  osc.frequency.value = freq; osc2.frequency.value = freq * 2.003;
+  filtro.type = &quot;lowpass&quot;; filtro.frequency.setValueAtTime(3500, inicio); filtro.frequency.exponentialRampToValueAtTime(700, inicio + 1.6);
+  ganho.gain.setValueAtTime(0.0001, inicio);
+  ganho.gain.exponentialRampToValueAtTime(0.22, inicio + 0.01);
+  ganho.gain.exponentialRampToValueAtTime(0.0001, inicio + 2.2);
+  const g2 = ctxAudio.createGain(); g2.gain.value = 0.25;
+  osc.connect(filtro); osc2.connect(g2); g2.connect(filtro);
+  filtro.connect(ganho); ganho.connect(ctxAudio.destination);
+  osc.start(inicio); osc2.start(inicio);
+  osc.stop(inicio + 2.3); osc2.stop(inicio + 2.3);
+}
+
+const campo = document.getElementById(&quot;busca&quot;);
+const msg = document.getElementById(&quot;msg&quot;);
+const nomeEl = document.getElementById(&quot;nome&quot;);
+const desenhoEl = document.getElementById(&quot;desenho&quot;);
+
+function mostra() {
+  msg.textContent = &quot;&quot;; nomeEl.textContent = &quot;&quot;; desenhoEl.innerHTML = &quot;&quot;; atual = null;
+  const t = campo.value;
+  if (!t.trim()) return;
+  const r = acha(t);
+  if (!r) { msg.textContent = &quot;Acorde não encontrado. Tente outro, como C, Am ou G7.&quot;; return; }
+  atual = r;
+  nomeEl.textContent = r.nome;
+  desenhoEl.innerHTML = desenha(r);
+}
+
+campo.addEventListener(&quot;input&quot;, mostra);
+campo.addEventListener(&quot;keydown&quot;, e =&gt; { if (e.key === &quot;Enter&quot;) mostra(); });
+document.getElementById(&quot;buscar&quot;).addEventListener(&quot;click&quot;, mostra);
+document.getElementById(&quot;limpar&quot;).addEventListener(&quot;click&quot;, () =&gt; { campo.value = &quot;&quot;; mostra(); });
+document.getElementById(&quot;ouvir&quot;).addEventListener(&quot;click&quot;, () =&gt; { if (atual) toca(atual); else msg.textContent = &quot;Busque um acorde primeiro.&quot;; });
+document.getElementById(&quot;canhoto&quot;).addEventListener(&quot;click&quot;, function() {
+  canhoto = !canhoto; this.classList.toggle(&quot;on&quot;, canhoto);
+  if (atual) desenhoEl.innerHTML = desenha(atual);
+});
+
+// Começa mostrando um acorde de exemplo
+campo.value = &quot;C&quot;; mostra();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<h2 id="o-que-a-página-faz">O que a página faz</h2>
+<p>Você digita o nome do acorde e o braço aparece na vertical, no estilo do Cifra Club, com fundo escuro. As bolinhas mostram onde ficam os dedos, com o número do dedo dentro: 1 indicador, 2 médio, 3 anelar e 4 mindinho. O X embaixo marca a corda que não toca e o círculo vazio marca a corda solta. O botão Ouvir acorde toca o som do acorde, com as cordas soando uma depois da outra, como num dedilhado rápido. O botão Canhoto inverte o braço.</p>
+<h2 id="acordes-que-funcionam">Acordes que funcionam</h2>
+<p>Maiores, menores, com sétima, sétima maior, menor com sétima, sus2, sus4, diminutos e aumentados, em qualquer nota, com sustenido ou bemol. Alguns acordes mais raros, como menor com sexta ou com nona, ainda não estão incluídos.</p>
+<h2 id="como-colocar-no-ar-com-um-link">Como colocar no ar com um link</h2>
+<p>Salve o código como acordes.html. Depois entre no site Netlify Drop, arraste o arquivo para lá e ele cria um link gratuito que você abre no celular quando quiser. Outra opção é o GitHub Pages.</p>
+</body>
+</html>
